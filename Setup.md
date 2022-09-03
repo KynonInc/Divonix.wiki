@@ -1,4 +1,4 @@
-# How to create a bot thru Discord Developers Portal.
+# How to create a Bot thru Discord Developers Portal.
 
 > In order to create a bot you must be logged in to your Discord account if needed.
 
@@ -17,7 +17,7 @@ Just bellow the following page, enable all Privileged Gateway Intents. This will
 
 ![image](https://user-images.githubusercontent.com/81579850/188270663-7900b3d7-476b-4faf-9470-dacb7b2fbeb2.png)
 
-# How to use your bot with Divonix's core.
+# How to use your Bot with Divonix's core.
 
 In the "Bot" category, inside the Build-A-Bot section you are going to see a blue button that says "Reset Token". A box will show up to clarify that your bot will stop working with the previous token you've used. In this case we want to copy one for the first time, press the blue button that says "Yes, do it!".
 
@@ -33,8 +33,10 @@ Copy the 32 Character long token and paste it into your ``config.yml`` which is 
 bot-token: your-discord-bot's-token-here
 ```
 
-To invite your bot:
-1. Head over to "OAuth2" section on the left
-2. Click on the "URL Generator"
-3. Check boxes "bot" and "applications.commands" (or even more if you need to). You can also check the needed bot permissions below. It's recommended to just check the "Administrator" checkbox since it gives all permissions.
-4. Copy the generated URL (below) and paste it into your browser 
+# How to add your Bot to your Discord server.
+
+Head over to the left side of your screen and click on the "OAuth2" category, there will be a dropdown in which you are going to press on "URL Generator". Check the following boxes ``bot`` and ``applications.commands``.
+
+> You could check more if needed to.
+
+You must also check the needed bot permissions bellow, it's recommended just to check ``Administrator`` as it grants all permissions to your bot. Afterwards copy the generated URL bellow and paste it into your web browser.
