@@ -1,3 +1,5 @@
+### Divonix Installation walkthrough video [here](https://www.youtube.com/watch?v=EPxOcAFNSi0).
+
 # How to create a Bot thru Discord Developers Portal.
 
 > In order to create a bot you must be logged in to your Discord account if needed.
